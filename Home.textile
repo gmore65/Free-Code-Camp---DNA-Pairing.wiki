@@ -1,0 +1,37 @@
+Welcome to the Free-Code-Camp---DNA-Pairing wiki!
+
+
+**# Free Code Camp - DNA Pairing**
+
+function pairElement(str) {
+  strArray = str.split('');
+  newArray = [];
+ 
+  function dna(y) {
+    switch (y) {
+      case "A":
+        newArray.push(["A","T"]);
+        break;
+      case "G":
+      	console.log("check")
+        newArray.push(["G","C"]);
+        break;
+      case "T":
+       newArray.push(["T","A"]);
+        break;
+      case "C":
+        newArray.push(["C","G"]);
+        break;
+    }
+  }
+  for (var x = 0; x < strArray.length; x++) {
+  	
+    console.log(strArray)
+    dna(newArray[x]);
+
+  }
+  console.log(newArray)
+  return newArray;
+}
+
+pairElement("GCG");
